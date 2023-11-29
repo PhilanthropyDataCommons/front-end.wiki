@@ -13,7 +13,7 @@ Title:
 > Bulk uploader
 
 Instructions:
-> **Your CSV should only include valid base fields.** Other fields will be ignored. You can start with [this template of recommended base fields].
+> **Your CSV should only include valid base fields.** Other fields will be ignored. You can start with [this template of recommended base fields](https://api.philanthropydatacommons.org/static/bulkUpload.csv).
 
 # Instruction panel
 
@@ -25,7 +25,7 @@ Title:
 Copy:
 > **Adding data via the bulk uploader** is drag-and-drop easy:
 > 
-> 1. Create a CSV of your data with base field keys as the first row (see table below). If you want, you can start with [this template of recommended base fields].
+> 1. Create a CSV of your data with base field keys as the first row (see table below). If you want, you can start with [this template of recommended base fields](https://api.philanthropydatacommons.org/static/bulkUpload.csv).
 > 2. Upload your CSV in the sidebar to the left.
 > 
 > Note that you cannot create new base fields via the bulk uploader. Any columns in your file that don’t match an existing base field will be ignored.
